@@ -1,0 +1,8 @@
+export enum ParkingSpotType {
+  SMALL = "SMALL",
+  MEDIUM = "MEDIUM",
+  LARGE = "LARGE",
+  ELECTRIC = "ELECTRIC",
+  HANDICAPPED = "HANDICAPPED",
+  REGULAR = "REGULAR",
+}

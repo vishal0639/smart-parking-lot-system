@@ -1,1 +1,0 @@
-console.log("Smart Parking Lot System initialized.");
